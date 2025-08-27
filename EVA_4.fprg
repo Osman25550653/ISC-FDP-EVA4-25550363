@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EVA_4"/>
+        <attribute name="authors" value="osman"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-26 05:54:17 p. m."/>
+        <attribute name="created" value="b3NtYW47UENPU01BTjsyMDI1LTA4LTI2OzA1OjQ1OjA0IHAuIG0uOzI1NDY="/>
+        <attribute name="edited" value="b3NtYW47UENPU01BTjsyMDI1LTA4LTI2OzA1OjU0OjE3IHAuIG0uOzE7MjY1OA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;EMPLEO:&quot;" newline="False"/>
+            <output expression="&quot;POLICIA&quot;" newline="True"/>
+            <output expression="&quot;SALARIO:&quot;" newline="False"/>
+            <output expression="25000" newline="True"/>
+            <output expression="&quot;HORAS A LA SEMANDA:&quot;" newline="False"/>
+            <output expression="10" newline="True"/>
+            <output expression="&quot;&#191;REQUIERE INGLES?&quot;" newline="False"/>
+            <output expression="false" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
